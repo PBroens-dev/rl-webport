@@ -8,3 +8,6 @@ my third webport. this game was a dream to make, took a week and a day to optimi
 - `r2-gz-c21/` holds the older build's code parts, kept for copies of the page that still point here through jsDelivr. The favicon, font, logo and `uew-out.js` are used by pages through the `favicon-v1`, `font-v1` and `media-v1` tags; don't delete those tags.
 
 Unofficial fan project, not affiliated with Psyonix or Epic Games. It never asks for a password or account details.
+
+## AI Disclosure
+everything here was static recompiled using Claude Opus/Sonnet 5.5, what do you expect lol the code is unreadable its not a decompilation and its not human-readable
